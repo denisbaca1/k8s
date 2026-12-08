@@ -8,7 +8,7 @@ data:
     <html lang="en">
     <head>
       <meta charset="utf-8">
-      <title>My App</title>
+      <title>This is my first k8s and argocd</title>
     </head>
     <body>
       <h1>Hello from Argo CD with two identical pods!another change/ another one</h1>
