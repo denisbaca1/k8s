@@ -34,6 +34,7 @@ spec:
           image: nginx:stable-alpine
           ports:
             - containerPort: 80
+              nodePort: 30080
           volumeMounts:
             - name: html
               mountPath: /usr/share/nginx/html
