@@ -51,7 +51,7 @@ spec:
     - name: http
       port: 8080
       targetPort: 8080
+      nodePort: 8081
     - name: agent
       port: 50000
       targetPort: 50000
-      nodePort: 8081
