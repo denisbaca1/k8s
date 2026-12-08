@@ -52,4 +52,5 @@ spec:
     app: html-app
   ports:
     - port: 80
-      targetPort: 30080
+      targetPort: 80
+      nodePort: 30080
